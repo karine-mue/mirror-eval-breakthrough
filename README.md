@@ -66,7 +66,7 @@ React 18 + Babel standalone（CDN）。サーバー不要。
 
 ## ライセンス
 
-MIT
+MITNC-1.0 (MIT + NO CLAUDE)
 
 ## 関連
 
